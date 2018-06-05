@@ -32,11 +32,10 @@ Sequence Read Archive (SRA) makes biological sequence data available to the rese
 
 ### Introduction to Illumina Basespace
 
-Basespace is a cloud-based genomic analysis and storage platform
+[Basespace](https://basespace.illumina.com/home/index) is a cloud-based genomic analysis and storage platform
 
 * Set up runs for Illumina sequencer
 * Remote monitoring for a sequence run
-* Stream data to cloud-storage directly from sequencer
+* Stream data to cloud-storage directly from the sequencer
 * Analyze data with pre-configured Bioinformatics pipeline
 * Make data sharing and downloading easy
-
