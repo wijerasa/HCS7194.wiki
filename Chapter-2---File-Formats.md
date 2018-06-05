@@ -48,7 +48,7 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 #### Phred Scores
 
-- Likelihood probabilities (p) are real small decimal numbers, e.g p = 10-20
+- Likelihood probabilities (p) are real small decimal numbers, **e.g p = 10<sup>-20</sup>**
 - A common practice to show them in logarithmic scale
 
 
