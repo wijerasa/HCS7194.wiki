@@ -84,3 +84,8 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 | Phred Score | P<sub>Error</sub> |
 |:------------------------------------:|:--------------------------:|
+3|	~ 50 %
+10|	10%
+15|	3.16%
+20|	1%
+30|	0.1%
