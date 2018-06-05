@@ -22,3 +22,14 @@ GenInfo Backbone Id|	bbs\|number
 General database identifier|	gnl\|database\|identifier
 NCBI Reference Sequence|	ref\|accession\|locus
 Local Sequence identifier|	lcl\|identifier
+
+
+#### Filename extensions
+
+[[https://en.wikipedia.org/wiki/FASTA_format]]
+
+
+
+| Extension | Meaning |Notes |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+| [[Data QC\|PreAlignment-QC]]          | [[Adapter Trim\|Adapter-Trim]]    | [[Alignment\|Alignment]]         |
