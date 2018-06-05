@@ -1,5 +1,7 @@
 Raw read Archives and Cloud services – SRA (Sequence Read Archive) and Illumina Basespace
 
+<hr>
+
 ### Introduction to SRA
 
 Sequence Read Archive (SRA) makes biological sequence data available to the research community
@@ -25,6 +27,8 @@ Sequence Read Archive (SRA) makes biological sequence data available to the rese
 - Data growth
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/SRA.png)
+
+<hr>
 
 ### Introduction to Illumina Basespace
 
