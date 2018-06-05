@@ -6,6 +6,8 @@ Simple file format for DNA or peptide sequences.
 
 ### 1.1 Different Header Formats
 
+***
+
 [[https://en.wikipedia.org/wiki/FASTA_format]]
 
 | Database | Format |
