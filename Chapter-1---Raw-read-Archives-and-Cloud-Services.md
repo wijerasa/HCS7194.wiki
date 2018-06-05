@@ -18,6 +18,6 @@ Sequence Read Archive (SRA) makes biological sequence data available to the rese
 
 - Submitting data to SRA
 
-- (SRA Toolkit)[https://www.ncbi.nlm.nih.gov/sra/docs/submit/]
-	- (fastq-dump)[https://www.ncbi.nlm.nih.gov/sra/docs/submit/] Converts SRA data into fastq format
+- [SRA Toolkit](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
+	- [fastq-dump](https://www.ncbi.nlm.nih.gov/sra/docs/submit/) Converts SRA data into fastq format
 	- prefetch Allows command-line downloading of SRA
