@@ -130,7 +130,10 @@ Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 * The [header line](http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/Content/Vault/Informatics/Sequencing_Analysis/BS/swSEQ_mBS_FASTQFiles.htm
 ) of a Illumina Paired-end FASTQ file:
 
-`@<instrument>:<run number>:<flowcell ID>:<lane>:<tile>:<x-pos>:<y-pos> <read>:<is filtered>:<control number>:<sample number>`
+```
+@<instrument>:<run number>:<flowcell ID>:<lane>:<tile>:<x-pos>:<y-pos> <read>:<is filtered>:<control number>:<sample number>
+
+```
 
 | Element | Requirments |Description |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
@@ -152,16 +155,16 @@ Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 
 ### 3.0 Platform specific
 
-### 3.1 454 fastq
-
 ***
+- 454 fastq
+
 More information available here: [[https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#454]]
 
-### 3.2 Ion Torrent fastq
+- Ion Torrent fastq
 
 More information availbe here: https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#iontorrent
 
-### 3.3 Older Illumina fastq
+- Older Illumina fastq
 
 The older Illumina sequencers generated FASTQs with following headers.
 ```
