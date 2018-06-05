@@ -6,6 +6,8 @@ Simple file format for DNA or peptide sequences.
 
 #### Different Header Formats
 
+[[https://en.wikipedia.org/wiki/FASTA_format]]
+
 | Database | Format |
 |:------------------------------------:|:--------------------------:|
 GenBank|	gb\|accession\|locus
