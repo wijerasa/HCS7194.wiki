@@ -1,6 +1,6 @@
 ### 1.0 FASTA 
 
-**
+***
 
 Simple file format for DNA or peptide sequences.
 
@@ -30,6 +30,9 @@ Local Sequence identifier|	lcl\|identifier
 
 ### 1.2 Filename extensions
 
+***
+
+
 [[https://en.wikipedia.org/wiki/FASTA_format]]
 
 
@@ -46,11 +49,17 @@ Local Sequence identifier|	lcl\|identifier
 
 ### 2.0 FASTQ
 
+***
+
+
 A text-based format for storing both a biological sequence (usually nucleotide sequence) and its corresponding quality scores.
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/FASTQ.png)
 
 ### 2.1 Phred Scores
+
+***
+
 
 - Likelihood probabilities (p) are real small decimal numbers, **e.g p = 10<sup>-20</sup>**
 - A common practice to show them in logarithmic scale
@@ -73,7 +82,9 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 ### 2.3 Base Quality
 
-- A base-quality value represents the probability of that the corresponding base call is incorrect
+***
+
+- A base-quality value represents the prbility of that the corresponding base call is incorrect
 - Base qualities are ASCII (American Standard Code for Information Interchange) encoded Phred scores
 - Two variations have been in use
    - Sanger, Illumina Casava >1.8 variant
@@ -85,6 +96,9 @@ A text-based format for storing both a biological sequence (usually nucleotide s
       ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph6.png)
 
 ### 2.4 Phred Quality and Error
+
+***
+
 
 | Phred Score | P<sub>Error</sub> |
 |:------------------------------------:|:--------------------------:|
@@ -100,6 +114,9 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/Phred.png)
 
 ### 2.5 Paired-end vs. Single-end FASTQ
+
+***
+
 
 Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 
@@ -129,3 +146,6 @@ Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 |\<is filtered\>|	Y or N	Y| if the read is filtered (did not pass), N otherwise|
 |\<control number\>|	Numerical|	0 when none of the control bits are on, otherwise it is an even number. On HiSeq X and NextSeq systems, control specification is not performed and this number is always 0|
 |\<sample number\>|	Numerical|	Sample number from the sample sheet|
+
+
+***
