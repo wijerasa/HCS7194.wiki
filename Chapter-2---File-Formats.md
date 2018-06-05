@@ -180,6 +180,31 @@ HHHHHHHHHHHHHHHHHHHGHHHHHHHHHHHGFHFHHFHFHEHEEGBGGFHFHHGGBHHEEGGBGFGCDGGGDBGF
 ```
 
 - PacBio fastq
+
 More: [[https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#pacbio-ccs-circular-consensus-se]]
+
 - Helicos fastq
+
 More: [[https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#helicos-fastq-with-a-fixed-ascii]]
+
+### 4.0 HDF5 (Hierarchical Data Format)
+
+***
+A versatile data model that can represent very complex data and can include metadata.
+Read more: [[https://support.hdfgroup.org/HDF5/Tutor/HDF5Intro.pdf]]
+
+### 4.1 PacBio
+
+***
+More:
+
+- [[http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf]]
+- [[https://www.mathworks.com/help/matlab/import_export/importing-hierarchical-data-format-hdf5-files.html]]
+
+```bash
+wget http://files.pacb.com/software/hgap/HGAp_BAS_H5_DATA/HGAp_BAS_H5_DATA/BAC/m120729_040044_42134_c100384402550000001523033010171256_s1_p0.bas.h5
+
+h5ls -r  m120729_040044_42134_c100384402550000001523033010171256_s1_p0.bas.h5
+```
+
+
