@@ -1,10 +1,10 @@
-### FASTA 
+### 1.0 FASTA 
 
 Simple file format for DNA or peptide sequences.
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/FASTA.png)
 
-#### Different Header Formats
+#### 1.1 Different Header Formats
 
 [[https://en.wikipedia.org/wiki/FASTA_format]]
 
@@ -24,7 +24,7 @@ NCBI Reference Sequence|	ref\|accession\|locus
 Local Sequence identifier|	lcl\|identifier
 
 
-#### Filename extensions
+#### 1.2 Filename extensions
 
 [[https://en.wikipedia.org/wiki/FASTA_format]]
 
@@ -40,13 +40,13 @@ Local Sequence identifier|	lcl\|identifier
 
 <hr>
 
-### FASTQ
+### 2.0 FASTQ
 
 A text-based format for storing both a biological sequence (usually nucleotide sequence) and its corresponding quality scores.
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/FASTQ.png)
 
-#### Phred Scores
+#### 2.1 Phred Scores
 
 - Likelihood probabilities (p) are real small decimal numbers, **e.g p = 10<sup>-20</sup>**
 - A common practice to show them in logarithmic scale
@@ -67,7 +67,7 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph4.png)
 
-#### Base Quality
+#### 2.3 Base Quality
 
 - A base-quality value represents the probability of that the corresponding base call is incorrect
 - Base qualities are ASCII (American Standard Code for Information Interchange) encoded Phred scores
@@ -80,7 +80,7 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
       ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph6.png)
 
-#### Phred Quality and Error
+#### 2.4 Phred Quality and Error
 
 | Phred Score | P<sub>Error</sub> |
 |:------------------------------------:|:--------------------------:|
@@ -95,7 +95,7 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/Phred.png)
 
-#### Paired-end vs. Single-end FASTQ
+#### 2.5 Paired-end vs. Single-end FASTQ
 
 Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 
