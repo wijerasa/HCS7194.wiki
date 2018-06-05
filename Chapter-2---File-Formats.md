@@ -89,3 +89,6 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 15|	3.16%
 20|	1%
 30|	0.1%
+
+
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/Phred.png)
