@@ -80,3 +80,7 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
       ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph6.png)
 
+#### Phred Quality and Error
+
+| Phred Score | P~Error |
+|:------------------------------------:|:--------------------------:|
