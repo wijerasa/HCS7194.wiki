@@ -51,7 +51,7 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 - Likelihood probabilities (p) are real small decimal numbers, e.g p = 10-20
 - A common practice to show them in logarithmic scale
 
-i1
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph1.png)
 
 - Phred-Scaling is an integer mapping
 
