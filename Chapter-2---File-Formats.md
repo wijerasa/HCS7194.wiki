@@ -67,10 +67,16 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph4.png)
 
-Base Quality
+#### Base Quality
+
 - A base-quality value represents the probability of that the corresponding base call is incorrect
 - Base qualities are ASCII (American Standard Code for Information Interchange) encoded Phred scores
 - Two variations have been in use
    - Sanger, Illumina Casava >1.8 variant
+
+     ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph5.png)
+
    - Solexa pipeline variant –Software delivered with Illumina Genome Analyzer (GA) Illumina Casava > 1.3 and < 1.8
+
+      ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph6.png)
 
