@@ -91,4 +91,6 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 30|	0.1%
 
 
+[https://en.wikipedia.org/wiki/FASTQ_format]
+
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/Phred.png)
