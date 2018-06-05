@@ -35,5 +35,5 @@ Local Sequence identifier|	lcl\|identifier
 | fasta|	generic fasta|	Any generic fasta file. Other extensions can be fas, fa, seq, fsa|
 |fna|	fasta nucleic acid|	Used generically to specify nucleic acids|
 |ffn|	FASTA nucleotide of gene regions|	Contains coding regions for a genome|
-|faa|	|fasta amino acid|	Contains amino acids. A multiple protein fasta file can have the more specific extension mpfa|
-|frn|	|FASTA non-coding RNA|	Contains non-coding RNA regions for a genome, in DNA alphabet e.g. tRNA, rRNA|
+|faa|	fasta amino acid|	Contains amino acids. A multiple protein fasta file can have the more specific extension mpfa|
+|frn|	FASTA non-coding RNA|	Contains non-coding RNA regions for a genome, in DNA alphabet e.g. tRNA, rRNA|
