@@ -55,13 +55,17 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph1.png)
 
 
-- *Phred-Scaling* is an integer mapping
+- **Phred-Scaling** is an integer mapping
+
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph2.png)
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph3.png)
 
-- Phred Quality Score (Q)
+
+- **Phred Quality Score (Q)**
+
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/ph4.png)
 
 Base Quality
 - A base-quality value represents the probability of that the corresponding base call is incorrect
