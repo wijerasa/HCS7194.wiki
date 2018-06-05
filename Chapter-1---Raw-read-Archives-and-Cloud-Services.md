@@ -24,7 +24,7 @@ Sequence Read Archive (SRA) makes biological sequence data available to the rese
 
 - Data growth
 
-
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/SRA.png)
 
 ### Introduction to Illumina Basespace
 
