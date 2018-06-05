@@ -45,3 +45,7 @@ Local Sequence identifier|	lcl\|identifier
 A text-based format for storing both a biological sequence (usually nucleotide sequence) and its corresponding quality scores.
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/FASTQ.png)
+
+Phred Scores
+➢	Likelihood probabilities (p) are real small decimal numbers, e.g p = 10-20
+➢	Common practice to show them in logarithmic scale
