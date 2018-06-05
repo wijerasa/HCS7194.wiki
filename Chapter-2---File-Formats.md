@@ -113,3 +113,18 @@ Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/Content/Vault/Informatics/Sequencing_Analysis/BS/swSEQ_mBS_FASTQFiles.htm
 
 `@<instrument>:<run number>:<flowcell ID>:<lane>:<tile>:<x-pos>:<y-pos> <read>:<is filtered>:<control number>:<sample number>`
+
+| Element | Requirments |Description |
+|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
+@|	@|	Each sequence identifier line starts with @
+<instrument>|	Characters allowed: a–z, A–Z, 0–9 and underscore|	Instrument ID
+<run number>|	Numerical|	Run number on instrument
+<flowcell ID>|	Characters allowed: a–z, A–Z, 0–9|	 
+<lane>|	Numerical|	Lane number
+<tile>|	Numerical|	Tile number
+<x_pos>|	Numerical|	X coordinate of cluster
+<y_pos>|	Numerical|	Y coordinate of cluster
+<read>|	Numerical|	Read number. 1 can be single read or Read 2 of paired-end
+<is filtered>|	Y or N	Y| if the read is filtered (did not pass), N otherwise
+<control number>|	Numerical|	0 when none of the control bits are on, otherwise it is an even number.
+On HiSeq X and NextSeq systems, control specification is not performed and this number is always 0.
