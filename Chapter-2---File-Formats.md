@@ -37,3 +37,10 @@ Local Sequence identifier|	lcl\|identifier
 |ffn|	FASTA nucleotide of gene regions|	Contains coding regions for a genome|
 |faa|	fasta amino acid|	Contains amino acids. A multiple protein fasta file can have the more specific extension mpfa|
 |frn|	FASTA non-coding RNA|	Contains non-coding RNA regions for a genome, in DNA alphabet e.g. tRNA, rRNA|
+
+<hr>
+
+### FASTQ
+
+A text-based format for storing both a biological sequence (usually nucleotide sequence) and its corresponding quality scores.
+
