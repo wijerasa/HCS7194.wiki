@@ -171,6 +171,7 @@ The older Illumina sequencers generated FASTQs with following headers.
 @<machine_id>:<lane>:<tile>:<x_coord>:<y_coord>#<index>/<read>
 ```
 
+**Ex:**
 ```
 @HWI-ST745_0097:7:1101:1201:1000#0/1
 ACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCAACCCTAACCCTAACCCT
