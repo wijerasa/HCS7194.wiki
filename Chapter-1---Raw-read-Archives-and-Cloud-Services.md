@@ -22,7 +22,11 @@ Sequence Read Archive (SRA) makes biological sequence data available to the rese
 	- [fastq-dump](https://www.ncbi.nlm.nih.gov/sra/docs/submit/) Converts SRA data into fastq format
 	- [prefetch](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=prefetch) Allows command-line downloading of SRA
 
-Introduction to Illumina Basespace
+- Data growth
+
+
+
+### Introduction to Illumina Basespace
 
 Basespace is a cloud-based genomic analysis and storage platform
 
