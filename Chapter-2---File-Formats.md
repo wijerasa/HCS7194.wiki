@@ -8,8 +8,8 @@ Simple file format for DNA or peptide sequences.
 
 | Database | Format |
 |:------------------------------------:|:--------------------------:|
-GenBank	gb|accession|locus
-EMBL Data Library	emb|accession|locus
-DDBJ, DNA Database of Japan	dbj|accession|locus
-NBRF PIR	pir||entry
-Protein Research Foundation	prf||name
+GenBank|	gb\|accession\|locus
+EMBL Data Library|	emb\|accession\|locus
+DDBJ, DNA Database of Japan|	dbj\|accession\|locus
+NBRF PIR|	pir\|\|entry
+Protein Research Foundation|	prf\|\|name
