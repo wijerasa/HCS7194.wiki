@@ -15,3 +15,10 @@ EMBL Data Library|	emb\|accession\|locus
 DDBJ, DNA Database of Japan|	dbj\|accession\|locus
 NBRF PIR|	pir\|\|entry
 Protein Research Foundation|	prf\|\|name
+SWISS-PROT|	sp\|accession\|entry name
+Brookhaven Protein Data Bank|	pdb\|entry\|chain
+Patents|	pat\|country\|number
+GenInfo Backbone Id|	bbs\|number
+General database identifier|	gnl\|database\|identifier
+NCBI Reference Sequence|	ref\|accession\|locus
+Local Sequence identifier|	lcl\|identifier
