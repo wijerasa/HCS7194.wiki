@@ -94,3 +94,22 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 [[https://en.wikipedia.org/wiki/FASTQ_format]]
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/Phred.png)
+
+#### Paired-end vs. Single-end FASTQ
+
+Paired-end: This file contains reads generated using Paired-end DNA sequencing.
+
+* Paired-end data comes with separate files with forward and reverse reads or interleaved file
+* Illumina sequencer generated files are named as follows:
+ 
+[[https://support.illumina.com/help/BaseSpace_OLH_009008/Content/Source/Informatics/BS/NamingConvention_FASTQ-files-swBS.htm]]
+
+`10_S10_L001_R1_001.fastq.gz` and `10_S10_L001_R2_001.fastq.gz` or `10_S10_L001_R1_001.fastq.gz` for interleaved files.
+
+* Forward/reverse read indicators: ‘/1’ and ‘/2’ or  ‘1:N:0:GCTCATGA+ACTGCATA’ and ‘2:N:0:GCTCATGA+ACTGCATA’ at the end of the header line
+
+* The header line of a Illumina Paired-end FASTQ file:
+
+http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/Content/Vault/Informatics/Sequencing_Analysis/BS/swSEQ_mBS_FASTQFiles.htm
+
+`@<instrument>:<run number>:<flowcell ID>:<lane>:<tile>:<x-pos>:<y-pos> <read>:<is filtered>:<control number>:<sample number>`
