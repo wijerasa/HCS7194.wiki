@@ -126,5 +126,5 @@ http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/C
 |\<y_pos\>|	Numerical|	Y coordinate of cluster|
 |\<read\>|	Numerical|	Read number. 1 can be single read or Read 2 of paired-end|
 |\<is filtered\>|	Y or N	Y| if the read is filtered (did not pass), N otherwise|
-|\<control number\>|	Numerical|	0 when none of the control bits are on, otherwise it is an even number.
-On HiSeq X and NextSeq systems, control specification is not performed and this number is always 0|
+|\<control number\>|	Numerical|	0 when none of the control bits are on, otherwise it is an even number. On HiSeq X and NextSeq systems, control specification is not performed and this number is always 0|
+|\<sample number\>|	Numerical|	Sample number from the sample sheet|
