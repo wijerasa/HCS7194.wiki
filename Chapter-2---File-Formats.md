@@ -149,3 +149,21 @@ Paired-end: This file contains reads generated using Paired-end DNA sequencing.
 
 
 ***
+
+### 3.0 Platform specific
+
+### 3.1 454 fastq
+
+***
+More information available here: [[https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#454]]
+
+### 3.2 Ion Torrent fastq
+
+More information availbe here: https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#iontorrent
+
+### 3.3 Older Illumina fastq
+
+The older Illumina sequencers generated FASTQs with following headers.
+```
+@<machine_id>:<lane>:<tile>:<x_coord>:<y_coord>#<index>/<read>
+```
