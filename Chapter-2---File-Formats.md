@@ -46,6 +46,21 @@ A text-based format for storing both a biological sequence (usually nucleotide s
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/FASTQ.png)
 
-Phred Scores
-➢	Likelihood probabilities (p) are real small decimal numbers, e.g p = 10-20
-➢	Common practice to show them in logarithmic scale
+#### Phred Scores
+
+- Likelihood probabilities (p) are real small decimal numbers, e.g p = 10-20
+- A common practice to show them in logarithmic scale
+
+i1
+
+- Phred-Scaling is an integer mapping
+
+- Phred Quality Score (Q)
+
+Base Quality
+- A base-quality value represents the probability of that the corresponding base call is incorrect
+- Base qualities are ASCII (American Standard Code for Information Interchange) encoded Phred scores
+- Two variations have been in use
+   - Sanger, Illumina Casava >1.8 variant
+   - Solexa pipeline variant –Software delivered with Illumina Genome Analyzer (GA) Illumina Casava > 1.3 and < 1.8
+
