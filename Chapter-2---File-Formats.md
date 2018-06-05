@@ -117,7 +117,7 @@ http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/C
 | Element | Requirments |Description |
 |:------------------------------------:|:--------------------------:|:--------------------------------------------:|
 |@|	@|	Each sequence identifier line starts with @|
-|<instrument>|	Characters allowed: a–z, A–Z, 0–9 and underscore|	Instrument ID|
+|\<instrument\>|	Characters allowed: a–z, A–Z, 0–9 and underscore|	Instrument ID|
 |<run number>|	Numerical|	Run number on instrument|
 |<flowcell ID>|	Characters| allowed: a–z, A–Z, 0–9|	 
 |<lane>|	Numerical|	Lane number|
