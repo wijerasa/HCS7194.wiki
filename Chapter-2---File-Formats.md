@@ -44,3 +44,4 @@ Local Sequence identifier|	lcl\|identifier
 
 A text-based format for storing both a biological sequence (usually nucleotide sequence) and its corresponding quality scores.
 
+![](HCS7194/Images/FASTQ.png)
