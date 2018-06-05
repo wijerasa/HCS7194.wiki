@@ -6,6 +6,10 @@ Simple file format for DNA or peptide sequences.
 
 #### Different Header Formats
 
-| [[Previous Section\|PreAlignment-QC]] | [[This Section\|Adapter Trim]] | [[Next Section\|Alignment]] |
-|:------------------------------------:|:--------------------------:|:--------------------------------------------:|
-| [[Data QC\|PreAlignment-QC]]          | [[Adapter Trim\|Adapter-Trim]]    | [[Alignment\|Alignment]]         |
+| Database | Format |
+|:------------------------------------:|:--------------------------:|
+GenBank	gb|accession|locus
+EMBL Data Library	emb|accession|locus
+DDBJ, DNA Database of Japan	dbj|accession|locus
+NBRF PIR	pir||entry
+Protein Research Foundation	prf||name
