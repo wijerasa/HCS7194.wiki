@@ -216,6 +216,8 @@ Files are stored in hdf5 file format and have the extension of .fast5.
 
 ### 5.0 Legacy Formats
 
+***
+
 - SRF files
 A generic file format for stroing DNA sequence data
 
