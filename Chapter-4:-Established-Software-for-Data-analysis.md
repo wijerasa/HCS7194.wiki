@@ -28,3 +28,19 @@ More: [[https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-gui
 
 
 More: [[https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/reformat-guide/]]
+
+
+### 2.0 Aligners/Mappers
+
+* Next generation aligners are mappers NOT aligners
+* Selection criteria of an aligner
+* Platform (Illumina, PacBio, Oxford Nanopore, 454)
+* The software has been updated and maintained
+* What types of reads are supported? PE or SE or both
+* Gapped/ungapped alignment
+* Handling of unmapped reads and multiple hits
+
+More:
+
+[[http://evomics.org/2014/01/alignment-methods/]]
+[[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4695832/]]
