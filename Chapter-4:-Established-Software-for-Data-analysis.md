@@ -53,9 +53,9 @@ Algorithm-Based Classification of Multiple Aligners
   - Has table-base – seed and extend
   - BWT (Burrows Wheeler Transform)-based - 
 
-- Application-Specific Features of the Multiple Aligners
-  - Long Read Aligners
-    - PacBio
-    - Minion
-  - Meta-aligner
+### 2.2 Long Read Aligners
 
+- Application-Specific Features of the Multiple Aligners
+  - PacBio
+  - Minion
+  - Meta-aligner
