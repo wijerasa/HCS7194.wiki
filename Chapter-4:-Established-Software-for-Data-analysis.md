@@ -44,3 +44,18 @@ More:
 
 [[http://evomics.org/2014/01/alignment-methods/]]
 [[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4695832/]]
+
+### 2.1 Short Read Aligners
+Algorithm-Based Classification of Multiple Aligners 
+- Multiple algorithms have been used
+
+- Algorithms can be classified into two
+  - Has table-base – seed and extend
+  - BWT (Burrows Wheeler Transform)-based - 
+
+- Application-Specific Features of the Multiple Aligners
+  - Long Read Aligners
+    - PacBio
+    - Minion
+  - Meta-aligner
+
