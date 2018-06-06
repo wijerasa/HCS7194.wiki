@@ -69,6 +69,7 @@ More: [[https://www.hindawi.com/journals/bmri/2014/309650/]]
 
 ### 3.0 Assemblers
 
+***
 Assembly refers to aligning and merging longer DNA fragments to get original sequence.
 
 * De novo Assembler
