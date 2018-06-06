@@ -90,4 +90,4 @@ Assembly refers to aligning and merging longer DNA fragments to get original seq
 * genes covered
 
 **Software**
-Quast (Quality ASesment Tool)
+- Quast (Quality ASesment Tool)
