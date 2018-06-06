@@ -207,4 +207,23 @@ wget http://files.pacb.com/software/hgap/HGAp_BAS_H5_DATA/HGAp_BAS_H5_DATA/BAC/m
 h5ls -r  m120729_040044_42134_c100384402550000001523033010171256_s1_p0.bas.h5
 ```
 
+### 4.2 MinION Oxford Nanopore
+
+***
+Files are stored in hdf5 file format and have the extension of .fast5.
+
+[[https://porecamp.github.io/2016/tutorials/PoreCamp2016-02-MinIONData.pdf]]
+
+### 5.0 Legacy Formats
+
+- SRF files
+A generic file format for stroing DNA sequence data
+
+- Native Illumina
+
+**QSEQ** - They are named `_qseq.txt`. 
+
+`s_<lane>_<read>_<tile>_qseq.txt`
+
+[[http://www.bordeaux.inra.fr/live/pgtb/lib/exe/fetch.php?media=casava1.7_user_guide_15011196_a.pdf]]
 
