@@ -1,4 +1,7 @@
-- Base
+- Base::
+
+One of the molecules that form DNA and RNA molecules
+
 - Base pair (bp)
 - Contig
 - Gene mapping
