@@ -1,5 +1,8 @@
 ### 1.0 Quality Checking and Preprocessing
 
+***
+
+
 ### 1.1 FastQC – quality control tool for high-through put sequencing data
 
 Fastqc can summarize data coming from high-throughput sequencers.
@@ -32,7 +35,9 @@ More: [[https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/reformat-
 
 ### 2.0 Aligners/Mappers
 
-* Next generation aligners are mappers NOT aligners
+***
+
+* Next-generation aligners are mappers NOT aligners
 * Selection criteria of an aligner
   - Platform (Illumina, PacBio, Oxford Nanopore, 454)
   - The software has been updated and maintained
@@ -61,3 +66,28 @@ Algorithm-Based Classification of Multiple Aligners
   - [Meta-aligner](https://www.biorxiv.org/content/biorxiv/early/2016/06/21/060129.full.pdf)
 
 More: [[https://www.hindawi.com/journals/bmri/2014/309650/]]
+
+### 3.0 Assemblers
+
+Assembly refers to aligning and merging longer DNA fragments to get original sequence.
+
+* De novo Assembler
+* Reference guided Assembler
+* Hybrid Assembler
+* Genome Assembler
+* EST Assembler
+* Short Read Assemblers
+* Long Read Assemblers
+
+**Quality matrix of an Assembly**
+
+* N50: length for which the collection of all contigs of that length or longer covers at least 50% of assembly length 
+* L50: The minimum number X such that X longest contigs cover at least 50% of the assembly
+* NG50: where length of the reference genome is being covered
+* NA50 and NGA50: where aligned blocks instead of contigs are taken
+* Number of N’s per 100 kbp and GC %
+* missassemblies: misassembled and unaligned contigs or contigs bases
+* genes covered
+
+**Software**
+Quast (Quality ASesment Tool)
