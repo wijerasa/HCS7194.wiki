@@ -58,4 +58,6 @@ Algorithm-Based Classification of Multiple Aligners
 - Application-Specific Features of the Multiple Aligners
   - PacBio
   - Minion
-  - Meta-aligner
+  - [Meta-aligner](https://www.biorxiv.org/content/biorxiv/early/2016/06/21/060129.full.pdf)
+
+More: [[https://www.hindawi.com/journals/bmri/2014/309650/]]
