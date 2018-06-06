@@ -34,11 +34,11 @@ More: [[https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/reformat-
 
 * Next generation aligners are mappers NOT aligners
 * Selection criteria of an aligner
-* Platform (Illumina, PacBio, Oxford Nanopore, 454)
-* The software has been updated and maintained
-* What types of reads are supported? PE or SE or both
-* Gapped/ungapped alignment
-* Handling of unmapped reads and multiple hits
+  - Platform (Illumina, PacBio, Oxford Nanopore, 454)
+  - The software has been updated and maintained
+  - What types of reads are supported? PE or SE or both
+  - Gapped/ungapped alignment
+  - Handling of unmapped reads and multiple hits
 
 More:
 
