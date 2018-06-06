@@ -32,10 +32,9 @@ More: [[https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-gui
 
 More: [[https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/reformat-guide/]]
 
+***
 
 ### 2.0 Aligners/Mappers
-
-***
 
 * Next-generation aligners are mappers NOT aligners
 * Selection criteria of an aligner
@@ -67,9 +66,10 @@ Algorithm-Based Classification of Multiple Aligners
 
 More: [[https://www.hindawi.com/journals/bmri/2014/309650/]]
 
+***
+
 ### 3.0 Assemblers
 
-***
 Assembly refers to aligning and merging longer DNA fragments to get original sequence.
 
 * De novo Assembler
