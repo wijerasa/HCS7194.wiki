@@ -1,4 +1,3 @@
-<h1> CHAPTER 1 </h1>
 
 * <a href="https://github.com/wijerasa/HCS7194/blob/master/8-23-18-docs/README.md#-understadning-command-line-basics"> Understadning Command-Line Basics </a>
 
