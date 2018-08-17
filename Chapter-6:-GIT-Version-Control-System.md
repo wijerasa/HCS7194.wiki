@@ -52,7 +52,7 @@ git config --global user.email "your email"
 - `Git` Local and on your computer
 - `GitHub` Remote 
 
-*Important:* You don't need `GitHub` to use `Git` but `GitHub` allows you to share and collaborate with other users. Also, gives your local repository a backup.
+**Important:** You don't need `GitHub` to use `Git` but `GitHub` allows you to share and collaborate with other users. Also, gives your local repository a backup.
 
 
 
