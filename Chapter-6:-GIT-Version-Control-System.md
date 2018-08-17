@@ -54,7 +54,9 @@ git config --global user.email "your email"
 
 **Important:** You don't need `GitHub` to use `Git` but `GitHub` allows you to share and collaborate with other users. Also, gives your local repository a backup.
 
+## Creating a New Repository
 
+1. 
 
 
 
