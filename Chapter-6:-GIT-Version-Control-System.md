@@ -43,3 +43,18 @@ git config --global user.email "your email"
 
 `GitHub` is a web-based hosting service for version control using `git`
 
+- Set up a `GitHub` account
+- Navigating `GitHub`
+- `GitHub` profile personalizing
+
+## `Git` and `GitHub`
+
+- `Git` Local and on your computer
+- `GitHub` Remote 
+
+*Important:* You don't need `GitHub` to use `Git` but `GitHub` allows you to share and collaborate with other users. Also, gives your local repository a backup.
+
+
+
+
+
