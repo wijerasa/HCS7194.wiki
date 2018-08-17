@@ -27,8 +27,10 @@ https://git-scm.com/downloads
 
 ## Configure your `GIT` environment
 
-`$ git config --global user.name "Your git username"`
-`$ git config --global user.email "your email"
+```bash
+git config --global user.name "Your git username"
+git config --global user.email "your email"
+```
 
 - Only need to do this once
 - Check the configuration
