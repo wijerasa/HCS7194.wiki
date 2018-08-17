@@ -14,3 +14,30 @@ https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
 https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
 
+- Created by the same people who developed Linux
+- Can operate through the terminal
+
+## `GIT` installation
+
+- Download the `GIT` from the following link for your operating system.
+
+https://git-scm.com/downloads
+
+- Follow the on-screen instruction to get the `GIT` onto your system
+
+## Configure your `GIT` environment
+
+`$ git config --global user.name "Your git username"`
+`$ git config --global user.email "your email"
+
+- Only need to do this once
+- Check the configuration
+
+`$ git config --list`
+
+![](/Images/git2.png)
+
+## Introduction to GitHub
+
+`GitHub` is a web-based hosting service for version control using `git`
+
