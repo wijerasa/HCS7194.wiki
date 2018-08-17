@@ -56,7 +56,19 @@ git config --global user.email "your email"
 
 ## Creating a New Repository
 
-1. 
+1. Start a repository from scratch
+2. "Fork" another user's repository/repo
 
+### Step 1
 
+![](/Images/git4.png)
+
+### Step 2
+![](/Images/git3.png)
+
+- Provide a name for your repo
+- A brief description to your repo
+- Select the box next to "Initialize this repository with a README"
+- Add a license if needed
+- Hit the "Create repository"
 
