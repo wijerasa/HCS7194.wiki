@@ -10,7 +10,7 @@ https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 
 - Stream of snapshots
 
-![](Images/git1.png)
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/git1.png)
 
 https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
 
@@ -71,4 +71,3 @@ git config --global user.email "your email"
 - Select the box next to "Initialize this repository with a README"
 - Add a license if needed
 - Hit the "Create repository"
-
