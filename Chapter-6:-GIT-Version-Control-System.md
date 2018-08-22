@@ -76,4 +76,11 @@ git config --global user.email "your email"
 
 ## Creating a Local Copy of Git Repo
 
-- 
+```bash
+# make a directory for your new repo
+mkdir test-hcs
+
+# Navigate into the folder you just created
+
+cd test-hcs
+```
