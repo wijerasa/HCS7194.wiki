@@ -100,5 +100,5 @@ git init
 Point out your local directory to remote directory.
 
 ```bash
-git remote add origin 
+git remote add origin https://github.com/HCS7194-AU18/test-hcs.git
 ```
