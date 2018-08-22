@@ -76,11 +76,29 @@ git config --global user.email "your email"
 
 ## Creating a Local Copy of Git Repo
 
+### Step 1
+Make a directory for your new repo
+
 ```bash
-# make a directory for your new repo
+
 mkdir test-hcs
 
 # Navigate into the folder you just created
 
 cd test-hcs
+```
+
+### Step 2
+
+Initialize  a local `Git` repo
+```bash
+git init
+```
+
+### Step 3
+
+Point out your local directory to remote directory.
+
+```bash
+git remote add origin 
 ```
