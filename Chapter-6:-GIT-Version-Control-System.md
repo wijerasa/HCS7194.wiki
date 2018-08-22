@@ -141,3 +141,8 @@ git commit -m "My first edit"
 ```bash
 git push origin master
 ```
+
+## Other ways to get a repo
+
+- `fork` a repo
+- `clone` a repo
