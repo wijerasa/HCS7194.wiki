@@ -102,3 +102,11 @@ Point out your local directory to remote directory.
 ```bash
 git remote add origin https://github.com/HCS7194-AU18/test-hcs.git
 ```
+
+### Step 4
+
+Get content of the remote repo to `working_dir`
+
+```bash
+git pull origin master
+```
