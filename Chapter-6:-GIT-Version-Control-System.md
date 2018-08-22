@@ -37,7 +37,7 @@ git config --global user.email "your email"
 
 `$ git config --list`
 
-![](/Images/git2.png)
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/git2.png)
 
 ## Introduction to GitHub
 
