@@ -110,3 +110,34 @@ Get content of the remote repo to `working_dir`
 ```bash
 git pull origin master
 ```
+
+## Add/Edit your content
+
+### Step 1
+
+Edit your `README.md` file
+
+### Step 2
+
+Add the changes to the local repo
+
+```bash
+# Add all new files
+git add .
+
+```
+
+### Step 3
+
+```bash
+git commit -m "My first edit"
+
+```
+
+`Note:` This only updates the `local` repo but not the `remote` repo
+
+## Pushing the repo to the remote repo
+
+```bash
+git push origin master
+```
