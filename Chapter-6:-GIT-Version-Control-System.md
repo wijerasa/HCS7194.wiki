@@ -54,6 +54,8 @@ git config --global user.email "your email"
 
 **Important:** You don't need `GitHub` to use `Git` but `GitHub` allows you to share and collaborate with other users. Also, gives your local repository a backup.
 
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/git5.png)
+
 ## Creating a New Repository
 
 1. Start a repository from scratch
@@ -71,3 +73,7 @@ git config --global user.email "your email"
 - Select the box next to "Initialize this repository with a README"
 - Add a license if needed
 - Hit the "Create repository"
+
+## Creating a Local Copy of Git Repo
+
+- 
