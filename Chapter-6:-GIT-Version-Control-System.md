@@ -61,10 +61,10 @@ git config --global user.email "your email"
 
 ### Step 1
 
-![](/Images/git4.png)
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/git4.png)
 
 ### Step 2
-![](/Images/git3.png)
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/git3.png)
 
 - Provide a name for your repo
 - A brief description to your repo
