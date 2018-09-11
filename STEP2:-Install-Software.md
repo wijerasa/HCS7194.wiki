@@ -24,3 +24,23 @@ chmod a+x ./fastqc
 
 ./fastqc -h
 ```
+
+### BBduk
+
+URL: https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-guide/
+
+```bash
+# Move into Software folder, assuming you are inside FastQC folder
+cd ../
+
+# Download the BBduk to this folder using wget
+wget https://sourceforge.net/projects/bbmap/files/BBMap_38.23.tar.gz
+
+# Extract files
+tar -xvzf BBMap_38.23.tar.gz
+
+# Change the directory to bbmap
+cd bbmap
+
+# Check the software
+./bbduk.sh
