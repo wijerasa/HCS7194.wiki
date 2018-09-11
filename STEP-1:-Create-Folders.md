@@ -1,24 +1,25 @@
-* Populate your folder structure
+### Populate your folder structure
+```bash
+# As a good practice, folder name should start with Upper case letters
+mkdir RNASeq_Gene_Expression_Analysis
 
-As a good practice, folder name should start with Upper case letters
-`mkdir RNASeq_Gene_Expression_Analysis`
+# Create a folder for the software
 
-* Create a folder for the software
+mkdir RNASeq_Gene_Expression_Analysis/Software
 
-`mkdir RNASeq_Gene_Expression_Analysis/Software`
+# Create a folder for the Preprocessing
 
-* Create a folder for the Preprocessing
+mkdir RNASeq_Gene_Expression_Analysis/Preprocessing
 
-`mkdir RNASeq_Gene_Expression_Analysis/Preprocessing`
+# Create a folder for Read-Alignment
 
-* Create a folder for Read-Alignment
+mkdir RNASeq_Gene_Expression_Analysis/Read_Alignment`
 
-`mkdir RNASeq_Gene_Expression_Analysis/Read_Alignment`
+# Create a folder for Expression estimation
 
-* Create a folder for Expression estimation
+mkdir RNASeq_Gene_Expression_Analysis/Expression
 
-`mkdir RNASeq_Gene_Expression_Analysis/Expression`
+# Create a folder for Differential expression analysis
 
-*  Create a folder for Differential expression analysis
-
-`mkdir RNASeq_Gene_Expression_Analysis/Differential_Expression_Analysis`
+mkdir RNASeq_Gene_Expression_Analysis/Differential_Expression_Analysis
+```
