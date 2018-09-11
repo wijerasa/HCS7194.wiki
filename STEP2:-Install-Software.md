@@ -44,6 +44,7 @@ cd bbmap
 
 # Check the software
 ./bbduk.sh
+```
 
 ### HISAT2
 
