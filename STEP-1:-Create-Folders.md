@@ -1,6 +1,6 @@
 ### Populate your folder structure
 ```bash
-# As a good practice, folder name should start with Upper case letters
+# As a good practice, start  folder names with Upper case letters
 mkdir RNASeq_Gene_Expression_Analysis
 
 # Create a folder for the software
