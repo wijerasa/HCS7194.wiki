@@ -9,14 +9,15 @@ Go to SRA: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP049724
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/SRP049724.png)
 
-Download the TEXT file by  clicking on the link
+Download the RunInfoTable and Accession List  by  clicking on the buttons
 
 ```bash
 # Create a folder for metadata
 mkdir $wd/RNASeq_Gene_Expression_Analysis/Metadata
 
-# Move the PRJEB5348.txt to Metadata folder
-mv ~/Downloads/PRJEB5348.txt $wd/RNASeq_Gene_Expression_Analysis/Metadata
+# Move the SRR_Acc_List.txt  and to Metadata folder
+mv ~/Downloads/SRR_Acc_List.txt $wd/RNASeq_Gene_Expression_Analysis/Metadata
+mv ~/Downloads/SraRunTable.txt $wd/RNASeq_Gene_Expression_Analysis/Metadata
 
 # Change the directory to Metadata
 cd $wd/RNASeq_Gene_Expression_Analysis/Metadata
@@ -28,14 +29,15 @@ cut -f11 PRJEB5348.txt > sample_urls.txt
 
 ### Tutorial Experimental Design
 
-|RunAccession|	Lane|	Sample|	BiolRep|
+|Run|	Sample name|	dev stage|	treatment|
 |-----------|-----------|-----------|-----------|
-|ERR458493|	1|	WT|	1|
-|ERR458494|	2|	WT|	1|
-|ERR458495|	3|	WT|	1|
-|ERR458500|	1|	SNF2|	1|
-|ERR458501|	2|	SNF2|	1|
-|ERR458502|	3|	SNF2|	1|
+|SRR1649142|	U_24_r3|	24 h after flower opening|	Unpollinated|
+|SRR1649141|	U_24_r2|	24 h after flower opening|	Unpollinated|
+|SRR1649140|	U_24_r1|	24 h after flower opening|	Unpollinated|
+|SRR1649133|	P_24_r3|	24 h after pollination	|Pollinated|
+|SRR1649132|	P_24_r2	24 h after pollination	|Pollinated|
+|SRR1649131|	P_24_r1|	24 h after pollination|	Pollination|
+
 
 Create a table called 'experimental_desing' from the table above
 
