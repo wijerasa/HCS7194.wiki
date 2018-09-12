@@ -12,7 +12,7 @@ This section is shown in the No 1  box
   <ol start="i">
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP-1:-Create-Folders">Setup your working envirnment</a></li>
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP2:-Install-Software">Install Software</a></li>
-   <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP3:-Download-data">Downloading data</a></li>
+   <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP3:-Downloading-data">Downloading data</a></li>
 </ol> 
 
 
