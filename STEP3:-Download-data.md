@@ -47,4 +47,10 @@ nano experimental_design
 
 # Remove headers and create a new file with sample names
 sed 1d experimental_design | cut -f1 >  SRA_accession_tutorial.txt
+
+# Download each FastQ file using sratoolkit
+for acn in $(cat SRA_accession_tutorial.txt)
+do
+fastq-dump --outdir ../RAW_Reads/ --split-files --gzip $acn
+done
 ```
