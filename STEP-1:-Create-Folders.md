@@ -1,8 +1,8 @@
 ### Prepare OSC Environment
 ```bash
-# Make a soft link of your scratch folder onto your desktop
+# Make a Alias to your scratch folder PATH to easy navigation
 # Replace <osu8405> with your folder name
-ln -s /fs/scratch/PAS1407/<osu8405>/ ~/Desktop/HCS7194
+alias go_wd='cd /fs/scratch/PAS1407/<osu8405>/'
 
 ```
 ### Populate your folder structure
