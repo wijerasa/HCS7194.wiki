@@ -69,14 +69,14 @@ make
 
 ### STAR
 
-URL: https://ccb.jhu.edu/software/hisat2/index.shtml
+URL: https://github.com/alexdobin/STAR
 
 ```bash
-# Move into Software folder, assuming you are inside bbmap folder
+# Move into Software folder, assuming you are inside hista2 folder
 cd ../
 
-# Download the HISAT2 to this folder using git clone
-git clone https://github.com/infphilo/hisat2.git
+# Download the STAR to this folder using git clone
+git clone https://github.com/alexdobin/STAR.git
 
 # Change the directory to hisat2
 cd hisat2
