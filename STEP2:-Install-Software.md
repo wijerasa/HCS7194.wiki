@@ -94,9 +94,6 @@ wget https://sourceforge.net/projects/subread/files/subread-1.6.2/subread-1.6.2-
 # Extract files
 tar -xvf subread-1.6.2.tar.gz 
 
-# Change the directory to the extracted folder
-cd subread-1.6.2-Linux-x86_64
-
 # Check the software
 ./subread-1.6.2-Linux-x86_64/bin/featureCounts
 ```
