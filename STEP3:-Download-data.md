@@ -7,7 +7,7 @@
 ### To Download FastQ files
 Go to SRA: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP049724
 
-![](https://github.com/wijerasa/HCS7194/blob/master/Images/PRJEB5348.png)
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/SRP049724.png)
 
 Download the TEXT file by  clicking on the link
 
