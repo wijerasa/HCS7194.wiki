@@ -80,7 +80,7 @@ git clone https://github.com/alexdobin/STAR.git
 
 
 # Check the software
-STAR
+./STAR/bin/Linux_x86_64/STAR
 ```
 
 ### featureCounts
@@ -98,6 +98,22 @@ tar -xvf subread-1.6.2.tar.gz
 ./subread-1.6.2-Linux-x86_64/bin/featureCounts
 ```
 
+### Alternative way of loading Software on OSC
+```bash
+# Check software available in the OSC
+module avail
+
+# Select subread/1.5.0-p2 from the list
+module load subread/1.5.0-p2
+
+# Check loaded software
+module  list
+
+# You can unload the module for now
+module unload subread/1.5.0-p2
+```
+
+
 ## Q1: 
 Install multiQC by yourself
 
@@ -107,4 +123,12 @@ Install multiQC by yourself
 go_wd
 cd RNASeq_Gene_Expression_Analysis/Software/
 rm BBMap_38.23.tar.gz fastqc_v0.11.7.zip subread-1.6.2.tar.gz
+```
+
+### DESeq
+
+URL: https://bioconductor.org/packages/release/bioc/html/DESeq2.html
+
+```R
+
 ```
