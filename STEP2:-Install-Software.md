@@ -98,4 +98,11 @@ tar -xvf subread-1.6.2.tar.gz
 ./subread-1.6.2-Linux-x86_64/bin/featureCounts
 ```
 
-### Install multiQC 
+### Install multiQC by yourself.
+
+### Cleaning archived files
+
+```bash
+cd ~/Desktop/
+rm BBMap_38.23.tar.gz fastqc_v0.11.7.zip subread-1.6.2.tar.gz
+```
