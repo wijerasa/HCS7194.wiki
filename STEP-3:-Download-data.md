@@ -1,1 +1,9 @@
-### Go to the place where your Raw data is deposited ( Illumina basespace, SRA-Sequence Read Archive, ENA -European Nucleotide Archive, DDBJ-DNA Databank of Japan)
+### Go to the place where your Raw data is deposited 
+- Illumina basespace
+- SRA-Sequence Read Archive
+- ENA -European Nucleotide Archive
+- DDBJ-DNA Databank of Japan
+
+### Download FastQ files
+Go to ENA: https://www.ebi.ac.uk/ena/data/view/PRJEB5348
+
