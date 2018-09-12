@@ -35,7 +35,7 @@ cut -f11 PRJEB5348.txt > sample_urls.txt
 |SRR1649141|	U_24_r2|	24 h after flower opening|	Unpollinated|
 |SRR1649140|	U_24_r1|	24 h after flower opening|	Unpollinated|
 |SRR1649133|	P_24_r3|	24 h after pollination	|Pollinated|
-|SRR1649132|	P_24_r2	24 h after pollination	|Pollinated|
+|SRR1649132|	P_24_r2	|24 h after pollination	|Pollinated|
 |SRR1649131|	P_24_r1|	24 h after pollination|	Pollination|
 
 
