@@ -9,7 +9,7 @@ Go to ENA: https://www.ebi.ac.uk/ena/data/view/PRJEB5348
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/PRJEB5348.png)
 
-Download the TEXT file by 'click' on the link
+Download the TEXT file by  clicking on the link
 
 ```bash
 # Create a folder for metadata
