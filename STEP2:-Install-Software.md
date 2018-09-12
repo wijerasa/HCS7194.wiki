@@ -129,6 +129,17 @@ rm BBMap_38.23.tar.gz fastqc_v0.11.7.zip subread-1.6.2.tar.gz
 
 URL: https://bioconductor.org/packages/release/bioc/html/DESeq2.html
 
-```R
+```bash
+# Load R from the module list
+ module load R/3.5.0
 
+# Get access to R shell
+R
+```
+
+```r
+# Enter following and hit enter
+> source("https://bioconductor.org/biocLite.R")
+# Then, 
+> biocLite("DESeq2")
 ```
