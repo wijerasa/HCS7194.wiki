@@ -9,8 +9,8 @@ alias go_wd='cd /fs/scratch/PAS1407/<osu8405>/'
 
 
 ```bash
-# Go to `~/Desktop/HCS7194`
-cd ~/Desktop/HCS7194
+# Go to `/fs/scratch/PAS1407/osu8405/`
+go_wd
 ```
 
 ```bash
