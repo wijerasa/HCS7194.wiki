@@ -44,5 +44,5 @@ Create a table called 'experimental_desing' from the table above
 nano experimental_desing
 
 #Paste the content you copied
-# The CTRL+X and type 'yes' to confirm the changes to the file
+# The CTRL+X and hit "enter" to confirm the changes to the file
 ```
