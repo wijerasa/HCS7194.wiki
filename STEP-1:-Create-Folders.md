@@ -3,6 +3,7 @@
 # Make a Alias to your scratch folder PATH to easy navigation
 # Replace <osu8405> with your folder name
 alias go_wd='cd /fs/scratch/PAS1407/<osu8405>/'
+wd=/fs/scratch/PAS1407/osu8405/
 
 ```
 ### Populate your folder structure
