@@ -26,7 +26,7 @@ cut -f11 PRJEB5348.txt > sample_urls.txt
 
 ```
 
-### Metadata file
+### Tutorial Experimental Design
 
 |RunAccession|	Lane|	Sample|	BiolRep|
 |-----------|-----------|-----------|-----------|
