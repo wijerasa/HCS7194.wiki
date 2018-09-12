@@ -6,6 +6,12 @@ ln -s /fs/scratch/PAS1407/<osu8405>/ ~/Desktop/HCS7194
 
 ```
 ### Populate your folder structure
+Go to `~/Desktop/HCS7194`
+
+```bash
+cd ~/Desktop/HCS7194
+```
+
 ```bash
 # As a good practice, start  folder names with Upper case letters
 mkdir RNASeq_Gene_Expression_Analysis
