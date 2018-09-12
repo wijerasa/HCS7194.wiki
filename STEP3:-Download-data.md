@@ -22,9 +22,6 @@ mv ~/Downloads/SraRunTable.txt $wd/RNASeq_Gene_Expression_Analysis/Metadata
 # Change the directory to Metadata
 cd $wd/RNASeq_Gene_Expression_Analysis/Metadata
 
-# URLs for the samples are stored in 11th column
-cut -f11 PRJEB5348.txt > sample_urls.txt
-
 ```
 
 ### Tutorial Experimental Design
