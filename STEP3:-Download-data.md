@@ -42,8 +42,8 @@ cut -f11 PRJEB5348.txt > sample_urls.txt
 Create a table called 'experimental_desing' from the table above
 
 ```bash
-# open a emptyfile using nano editor
-nano experimental_desing
+# open an empty file using the nano editor
+nano experimental_design
 
 #Paste the content you copied
 # The CTRL+X and hit "enter" to confirm the changes to the file
