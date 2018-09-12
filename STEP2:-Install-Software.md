@@ -1,7 +1,7 @@
 ### Prepare OSC Environment
 ```bash
 # Make a soft link of your scratch folder to your desktop
-
+# Replace <osu8405> with your folder name
 ln -s /fs/scratch/PAS1407/<osu8405>/ ~/Desktop/HCS7194
 
 ```
