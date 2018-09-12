@@ -105,6 +105,6 @@ Install multiQC by yourself
 
 ```bash
 go_wd
-cd 
+cd RNASeq_Gene_Expression_Analysis/Software/
 rm BBMap_38.23.tar.gz fastqc_v0.11.7.zip subread-1.6.2.tar.gz
 ```
