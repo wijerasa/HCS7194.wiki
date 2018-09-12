@@ -97,3 +97,5 @@ tar -xvf subread-1.6.2.tar.gz
 # Check the software
 ./subread-1.6.2-Linux-x86_64/bin/featureCounts
 ```
+
+### Install multiQC 
