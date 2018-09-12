@@ -27,7 +27,7 @@ mkdir RNASeq_Gene_Expression_Analysis/Preprocessing
 
 # Create a folder for Read-Alignment
 
-mkdir RNASeq_Gene_Expression_Analysis/Read_Alignment`
+mkdir RNASeq_Gene_Expression_Analysis/Read_Alignment
 
 # Create a folder for Expression estimation
 
