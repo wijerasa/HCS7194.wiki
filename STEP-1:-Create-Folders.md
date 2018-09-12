@@ -19,6 +19,10 @@ go_wd
 # As a good practice, start  folder names with Upper case letters
 mkdir RNASeq_Gene_Expression_Analysis
 
+# Create a folder for the Raw Sequence data
+
+mkdir RNASeq_Gene_Expression_Analysis/RAW_Reads
+
 # Create a folder for the software
 
 mkdir RNASeq_Gene_Expression_Analysis/Software
