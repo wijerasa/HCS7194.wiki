@@ -9,8 +9,16 @@ Go to ENA: https://www.ebi.ac.uk/ena/data/view/PRJEB5348
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/PRJEB5348.png)
 
-``bash
-mv ~/Downloads/PRJEB5348.txt $wd/
-cut -f11 PRJEB5348
+Download the TEXT file by 'click' on the link
+
+```bash
+# Create a folder for metadata
+mkdir $wd/RNASeq_Gene_Expression_Analysis/Metadata
+# Move the PRJEB5348.txt to Metadata folder
+mv ~/Downloads/PRJEB5348.txt $wd/RNASeq_Gene_Expression_Analysis/Metadata
+cd $wd/RNASeq_Gene_Expression_Analysis/Metadata
+
+# URLs for the samples are stored on 11th column
+cut -f11 PRJEB5348.txt 
 
 ```
