@@ -2,7 +2,7 @@ Raw read Archives and Cloud services – SRA (Sequence Read Archive) and Illumin
 
 <hr>
 
-### Introduction to [SRA](https://www.ncbi.nlm.nih.gov/sra)
+### Introduction to SRA- https://www.ncbi.nlm.nih.gov/sra
 
 Sequence Read Archive (SRA) makes biological sequence data available to the research community
 
