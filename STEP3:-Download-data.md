@@ -25,3 +25,14 @@ cd $wd/RNASeq_Gene_Expression_Analysis/Metadata
 cut -f11 PRJEB5348.txt > sample_urls.txt
 
 ```
+
+### Metadata file
+
+RunAccession	Lane	Sample	BiolRep
+|===========|=======|=======|=========|
+ERR458493	1	WT	1
+ERR458494	2	WT	1
+ERR458495	3	WT	1
+ERR458500	1	SNF2	1
+ERR458501	2	SNF2	1
+ERR458502	3	SNF2	1
