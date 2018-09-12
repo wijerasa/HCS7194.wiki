@@ -13,8 +13,7 @@ This section is shown in the No 1  box
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP-1:-Create-Folders">Setup your working envirnment</a></li>
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP2:-Install-Software">Install Software</a></li>
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP3:-Download-data">Downloading data</a></li>
-    <li><a href="https://www.osc.edu/resources/getting_started">Getting Started</a></li>
-    <li><a href="https://www.osc.edu/supercomputing/support/account">Project Applications</a></li>
+ 
   </ol>
 
 # Step 2: Data processing
