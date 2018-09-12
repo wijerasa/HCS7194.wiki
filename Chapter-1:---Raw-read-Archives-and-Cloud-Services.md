@@ -18,7 +18,7 @@ Sequence Read Archive (SRA) makes biological sequence data available to the rese
     - Pacific Biosciences SMRT
     - Oxford Nanopore Minion sequencer???
 
-- Submitting data to SRA
+- [Submitting data to SRA](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#)
 
 - [SRA Toolkit](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
 	- [fastq-dump](https://www.ncbi.nlm.nih.gov/sra/docs/submit/) Converts SRA data into fastq format
