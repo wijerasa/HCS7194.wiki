@@ -14,8 +14,11 @@ Download the TEXT file by  clicking on the link
 ```bash
 # Create a folder for metadata
 mkdir $wd/RNASeq_Gene_Expression_Analysis/Metadata
+
 # Move the PRJEB5348.txt to Metadata folder
 mv ~/Downloads/PRJEB5348.txt $wd/RNASeq_Gene_Expression_Analysis/Metadata
+
+# Change the directory to Metadata
 cd $wd/RNASeq_Gene_Expression_Analysis/Metadata
 
 # URLs for the samples are stored on 11th column
