@@ -14,10 +14,10 @@ This section is shown in the No 1  box
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP2:-Install-Software">Install Software</a></li>
    <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP3:-Download-data">Downloading data</a></li>
  
-  </ol>
-
-# Step 2: Data processing
+<li><strong>Step 2: Data processing</strong></li>
 This section is shown in the No 2 and 3  boxes
 
-# Step 3: Post-processing
+<li><strong>Step 3: Post-processing</strong></li>
 This section is shown in the No 4 box
+
+  </ol>
