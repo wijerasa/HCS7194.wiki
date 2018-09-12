@@ -29,7 +29,7 @@ cut -f11 PRJEB5348.txt > sample_urls.txt
 ### Metadata file
 
 RunAccession	Lane	Sample	BiolRep
-|===========|=======|=======|=========|
+|-----------|-----------|-----------|-----------|
 ERR458493	1	WT	1
 ERR458494	2	WT	1
 ERR458495	3	WT	1
