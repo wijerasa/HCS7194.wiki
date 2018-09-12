@@ -78,14 +78,9 @@ cd ../
 # Download the STAR to this folder using git clone
 git clone https://github.com/alexdobin/STAR.git
 
-# Change the directory to hisat2
-cd hisat2
-
-# Create binaries
-make
 
 # Check the software
-./hisat2
+STAR
 ```
 
 ### featureCounts
@@ -93,9 +88,6 @@ make
 URL: http://subread.sourceforge.net
 
 ```bash
-# Move into Software folder, assuming you are inside hisat2 folder
-cd ../
-
 # Download the Subread to this folder using wget, but save it as subread-1.6.2.tar.gz
 wget https://sourceforge.net/projects/subread/files/subread-1.6.2/subread-1.6.2-Linux-x86_64.tar.gz -O subread-1.6.2.tar.gz
 
