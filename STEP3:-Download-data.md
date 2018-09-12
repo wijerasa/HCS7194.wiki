@@ -1,6 +1,6 @@
 ### Go to the place where your Raw data is deposited 
 - Illumina basespace
-- ![SRA-Sequence Read Archive](https://github.com/wijerasa/HCS7194/wiki/Chapter-1:---Raw-read-Archives-and-Cloud-Services)
+- [SRA-Sequence Read Archive](https://github.com/wijerasa/HCS7194/wiki/Chapter-1:---Raw-read-Archives-and-Cloud-Services)
 - ENA -European Nucleotide Archive
 - DDBJ-DNA Databank of Japan
 
