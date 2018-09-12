@@ -45,4 +45,7 @@ nano experimental_desing
 
 #Paste the content you copied
 # The CTRL+X and hit "enter" to confirm the changes to the file
+
+# Remove headers and create a new file with sample names
+sed 1d experimental_desing | cut -f1 >  sample_names.txt
 ```
