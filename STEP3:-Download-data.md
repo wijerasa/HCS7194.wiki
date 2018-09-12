@@ -36,3 +36,13 @@ cut -f11 PRJEB5348.txt > sample_urls.txt
 |ERR458500|	1|	SNF2|	1|
 |ERR458501|	2|	SNF2|	1|
 |ERR458502|	3|	SNF2|	1|
+
+Create a table called 'experimental_desing' from the table above
+
+```bash
+# open a emptyfile using nano editor
+nano experimental_desing
+
+#Paste the content you copied
+# The CTRL+X and type 'yes' to confirm the changes to the file
+```
