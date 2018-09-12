@@ -1,12 +1,16 @@
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/Bioinformatics_Pipelines.png)
 
  
-This section is shown in the No 1  box
+
+***
+
 
 <ol start="1">
   <li><strong>Step 1: Preprocessing</strong></li>
+
+This section is shown in the No 1  box
   <ol start="i">
-   <li><a href="https://www.osc.edu/about/mission">About the Ohio Supercomputer Center</a></li>
+   <li><a href="https://github.com/wijerasa/HCS7194/wiki/STEP-1:-Create-Folders">Setup your working envirnment</a></li>
    <li><a href="https://www.osc.edu/services">Services</a></li>
    <li><a href="https://www.osc.edu/services/cluster_computing">Cluster Computing</a></li>
     <li><a href="https://www.osc.edu/resources/getting_started">Getting Started</a></li>
