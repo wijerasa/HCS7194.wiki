@@ -1,1 +1,1 @@
-Welcome to the HCS7194 wiki!
+![](https://github.com/wijerasa/HCS7194/blob/master/Images/Bioinformatics_Pipelines.png)
