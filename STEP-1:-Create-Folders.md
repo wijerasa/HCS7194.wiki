@@ -6,9 +6,10 @@ ln -s /fs/scratch/PAS1407/<osu8405>/ ~/Desktop/HCS7194
 
 ```
 ### Populate your folder structure
-Go to `~/Desktop/HCS7194`
+
 
 ```bash
+# Go to `~/Desktop/HCS7194`
 cd ~/Desktop/HCS7194
 ```
 
