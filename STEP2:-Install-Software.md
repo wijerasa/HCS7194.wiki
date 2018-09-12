@@ -1,3 +1,10 @@
+### Prepare OSC Environment
+```bash
+# Make a soft link of your scratch folder to your desktop
+
+ln -s /fs/scratch/PAS1407/<osu8405>/ ~/Desktop/HCS7194
+
+```
 ### Download and configure your software
 
 #### Fastqc
@@ -67,6 +74,27 @@ make
 ./hisat2
 ```
 
+### STAR
+
+URL: https://ccb.jhu.edu/software/hisat2/index.shtml
+
+```bash
+# Move into Software folder, assuming you are inside bbmap folder
+cd ../
+
+# Download the HISAT2 to this folder using git clone
+git clone https://github.com/infphilo/hisat2.git
+
+# Change the directory to hisat2
+cd hisat2
+
+# Create binaries
+make
+
+# Check the software
+./hisat2
+```
+
 ### featureCounts
 
 URL: http://subread.sourceforge.net
@@ -87,4 +115,3 @@ cd subread-1.6.2-Linux-x86_64
 # Check the software
 ./subread-1.6.2-Linux-x86_64/bin/featureCounts
 ```
-
