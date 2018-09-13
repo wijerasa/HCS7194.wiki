@@ -5,7 +5,9 @@
 - DDBJ-DNA Databank of Japan
 
 ### To Download FastQ files
+
 Data for this tutorial were deposited to SRA.
+
 Manuscript: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4245787/
 Go to SRA: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP049724
 
