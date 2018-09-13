@@ -8,8 +8,8 @@
 
 Data for this tutorial were deposited to SRA.
 
-Manuscript: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4245787/
-Go to SRA: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP049724
+- Manuscript: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4245787/
+- Go to SRA: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP049724
 
 ![](https://github.com/wijerasa/HCS7194/blob/master/Images/SRP049724.png)
 
